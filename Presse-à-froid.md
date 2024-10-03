@@ -9,7 +9,7 @@ Ce guide vous accompagnera dans l'utilisation des **presses à froid manuelles**
 Le choix des liants dépend du type de matériau utilisé pour le pressage. Voici une liste des matériaux et des liants communs pour la presse à froid :
 
 - **Terres Excavées** :
-  - Liant recommandé : **Argile**, **chaux\* **, ou **liant hydraulique** (ciment faible).
+  - Liant recommandé : **Argile**, **chaux** \*, ou **liant hydraulique** (ciment faible).
   
 - **Terres Cuites (briques ou tuiles recyclées)** :
   - Liant recommandé : **Ciment**, **chaux\* **, ou mélanges de chaux et ciment.
