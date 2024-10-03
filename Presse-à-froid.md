@@ -12,12 +12,13 @@ Le choix des liants dépend du type de matériau utilisé pour le pressage. Voic
   - Liant recommandé : **Argile**, **chaux** \*, ou **liant hydraulique** (ciment faible).
   
 - **Terres Cuites (briques ou tuiles recyclées)** :
-  - Liant recommandé : **Ciment**, **chaux\* **, ou mélanges de chaux et ciment.
+  - Liant recommandé : **Ciment**, **chaux** \*, ou mélanges de chaux et ciment.
 
 - **Béton (débris de béton)** :
   - Liant recommandé : **Ciment**, ou **cendres volantes** (en fonction du projet).
 
 \* *l'utilisation de chaud ne sera pas à appliquer dans ce hackathon pour des raison de sécurité*
+
 ---
 
 ## Matériaux Nécessaires
