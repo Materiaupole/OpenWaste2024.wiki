@@ -19,7 +19,7 @@ Pendant ces deux jours, vous serez répartis en équipes, chacune dédiée à l'
 - les Prix
 
 # Ressources Matériaux
-- Terres Excavées
+- [Terres Excavées](https://github.com/Materiaupole/OpenWaste2024/wiki/Terres-Excav%C3%A9es)
 - Terres Cuites
 - Bétons
 
