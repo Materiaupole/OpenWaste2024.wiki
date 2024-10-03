@@ -11,7 +11,7 @@ Les débris de terre cuite proviennent de plusieurs sources, notamment :
 - **Chutes de production** : Résidus générés lors de la fabrication de produits en terre cuite.
 - **Recyclage** : Débris issus de projets de rénovation ou de réparation.
 
-*Dans le cadre du Hackathon Open Waste BTP 2024 nos Bétons nous sont fournit par [Valobat](https://www.valobat.fr/)*
+*Dans le cadre du Hackathon Open Waste BTP 2024 nos terres cuites nous sont fournit par [Valobat](https://www.valobat.fr/)*
 
 ## Problématiques Associées
 
