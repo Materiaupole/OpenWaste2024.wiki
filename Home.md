@@ -14,7 +14,7 @@ Pendant ces deux jours, vous serez répartis en équipes, chacune dédiée à l'
 
 # Informations Générales
 - Charte du Fablab de l'ICAM
-- Réglement du Hackathon
+- [Réglement du Hackathon](https://github.com/Materiaupole/OpenWaste2024/blob/main/Chartes%20et%20reglements/R%C3%A8glement%20Open%20Waste%20BTP%20V0.pdf)
 - Plan des locaux
 - les Prix
 
