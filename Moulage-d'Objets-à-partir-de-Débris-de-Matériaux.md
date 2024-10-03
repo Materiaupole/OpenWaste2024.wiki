@@ -1,4 +1,4 @@
-# Tutoriel : Moulage d'Objets à partir de Débris de Matériaux
+# Moulage d'Objets à partir de Débris de Matériaux
 
 ## Introduction
 
