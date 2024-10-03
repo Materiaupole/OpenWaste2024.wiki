@@ -27,7 +27,7 @@ Pendant ces deux jours, vous serez répartis en équipes, chacune dédiée à l'
 - [Impression 3D](https://github.com/Materiaupole/OpenWaste2024/wiki/Impression-3D)
 - [Moulage d'Objets à partir de Débris de Matériaux](https://github.com/Materiaupole/OpenWaste2024/wiki/Moulage-d'Objets-%C3%A0-partir-de-D%C3%A9bris-de-Mat%C3%A9riaux)
 - [Presse à froid](https://github.com/Materiaupole/OpenWaste2024/wiki/Presse-%C3%A0-froid)
-- [Préparation moule silicone]()
+- [Préparation moule silicone](https://github.com/Materiaupole/OpenWaste2024/wiki/Moules-en-Silicone)
 
 # Inspirations
 
