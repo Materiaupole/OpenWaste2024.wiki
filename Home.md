@@ -6,7 +6,7 @@ Durant cet événement dédié à l’innovation dans les  matériaux et procéd
 
 **Ici vous trouverez un ensemble de ressources préparées pour vous inspirer et commencer à travailler sur votre projet**
 
-![](Pictures/2024_Affiche Programme OPENWASTE.jpg)
+![test](Pictures/2024_Affiche Programme OPENWASTE.jpg)
 
 # Brief du projet :
 
