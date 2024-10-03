@@ -6,7 +6,7 @@ Durant cet événement dédié à l’innovation dans les  matériaux et procéd
 
 **Ici vous trouverez un ensemble de ressources préparées pour vous inspirer et commencer à travailler sur votre projet**
 
-![test](Pictures/2024_Affiche Programme OPENWASTE.jpg)
+![test](https://github.com/Materiaupole/OpenWaste2024/blob/main/Pictures/2024_Affiche%20Programme%20OPENWASTE.jpg)
 
 # Brief du projet :
 
