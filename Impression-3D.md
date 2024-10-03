@@ -121,10 +121,3 @@ Une fois votre modèle prêt, sélectionnez les paramètres d'impression :
 - **Préparez bien votre modèle** : Évitez les modèles trop complexes ou trop volumineux, surtout si vous n'avez pas encore beaucoup d'expérience avec l'impression 3D.
 - **Communiquez avec le FabLab** : Ils sont là pour vous aider à réussir vos impressions, donc n'hésitez pas à poser des questions ou à leur demander des conseils avant de soumettre votre fichier.
 
----
-
-## Conclusion
-
-L'impression 3D est un outil puissant pour concrétiser vos idées pendant le hackathon. En suivant ce guide, vous serez capable de préparer efficacement vos fichiers et de tirer le meilleur parti des machines disponibles. Souvenez-vous de respecter les règles du FabLab et de bien planifier vos impressions pour garantir un flux de travail optimal.
-
-Bon courage et que la créativité soit avec vous !
