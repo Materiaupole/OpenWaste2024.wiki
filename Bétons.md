@@ -12,6 +12,8 @@ Le béton est produit par le mélange des composants suivants :
 - **Eau** : Nécessaire pour l'hydratation du ciment.
 - **Adjuvants** : Additifs qui modifient certaines propriétés du béton (temps de prise, résistance, etc.).
 
+*Dans le cadre du Hackathon Open Waste BTP 2024 nos Bétons nous sont fournit par [Valobat](https://www.valobat.fr/)* 
+
 ## Problématiques Associées
 
 - **Déchets de Construction** : Les démolitions de structures en béton génèrent de grandes quantités de déchets.
