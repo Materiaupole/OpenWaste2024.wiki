@@ -38,7 +38,3 @@ La gestion des bétons est soumise à plusieurs réglementations :
 1. **Démolition sélective** : Favoriser des méthodes de démolition qui permettent de récupérer le béton pour le recyclage.
 2. **Utilisation de matériaux recyclés** : Intégrer des granulats recyclés dans la production de nouveaux bétons pour réduire l'impact environnemental.
 3. **Conception durable** : Concevoir des structures en béton qui favorisent la durabilité et la facilité de démolition et de recyclage.
-
-## Conclusion
-
-La valorisation des bétons est cruciale pour minimiser les déchets du BTP et promouvoir une économie circulaire. En développant des solutions innovantes pour le recyclage et la réutilisation, nous pouvons transformer les défis environnementaux en opportunités durables pour l'avenir de la construction.
