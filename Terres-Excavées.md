@@ -59,7 +59,4 @@ Impact : Le projet montre qu’il est possible de créer des habitations entièr
 
 Lien : [Kerterre](https://kerterre.org/)
 
-
-## Conclusion
-
-La valorisation des terres excavées est essentielle pour réduire l'impact environnemental des projets de construction et promouvoir une économie circulaire. En développant des solutions innovantes, nous pouvons transformer ces matériaux en ressources précieuses pour les futurs projets.
+Plus dans la rubrique [Inspirations](https://github.com/Materiaupole/OpenWaste2024/wiki/Inspirations)
