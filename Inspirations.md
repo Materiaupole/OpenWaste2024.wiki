@@ -47,42 +47,45 @@
 - **Impact** : Sensibilisation des professionnels du bâtiment à des pratiques plus durables, et mise à disposition de savoir-faire techniques pour la construction écologique.
 - **Exemple** : Techniques de construction en terre crue, isolation naturelle avec des matériaux biosourcés.
 - **[Fiches Techniques Bâtiment (Pierre & Terre)](https://www.pierreetterre.org/fiches-techniques/)**
+
+---
+
 ## Terres Cuites
 
 ### Projets Inspirants
 
-### **La Brique de Terre Comprimée (BTC)**
+### La Brique de Terre Comprimée (BTC)
 - **Contexte** : La Brique de Terre Comprimée (BTC) est une technologie ancestrale remise au goût du jour pour le réemploi des terres cuites et crues dans le secteur de la construction.
 - **Application** : Les terres cuites concassées sont mélangées à des liants naturels et compressées dans des moules pour créer des briques solides et durables. Ces briques sont utilisées pour la construction de murs porteurs et de cloisons intérieures.
 - **Impact** : Ce projet valorise les matériaux locaux et limite l’empreinte carbone liée à la fabrication des matériaux de construction. Les BTC sont aussi connues pour leurs excellentes performances en isolation thermique et acoustique.
 - **Exemple** : La BTC est utilisée dans divers projets architecturaux en Afrique et en Europe, comme dans la construction d’habitations et d’écoles en zones rurales.
 
-#### **Hubency - Valorisation des Déchets de Terre Cuite**
+#### Hubency - Valorisation des Déchets de Terre Cuite
 - **Contexte** : Hubency travaille dans la gestion et la valorisation des déchets inertes issus de la construction, dont ceux liés à la terre cuite (briques et tuiles). La gestion de ces déchets est cruciale pour réduire l'empreinte carbone des chantiers.
 - **Application** : Le projet implique la collecte et le traitement des déchets de terre cuite pour les recycler et les réintroduire dans la chaîne de production. Ces matériaux sont réutilisés pour fabriquer de nouveaux produits de construction.
 - **Impact** : Réduction du volume de déchets inertes, diminution des coûts d'élimination et promotion d'une économie circulaire dans le secteur du BTP.
 - [Hubency](https://www.hubency.com/dechets-valorises/dechets-inertes/brique/)
 
 
-3. **CTMNC - Développement durable et économie circulaire en terre cuite**
+#### CTMNC - Développement durable et économie circulaire en terre cuite
 - **Contexte** : Le CTMNC (Centre Technique des Matériaux Naturels de Construction) mène des recherches pour intégrer la terre cuite dans une démarche de développement durable.
 - **Application** : Ils développent des méthodes pour recycler les déchets de terre cuite (briques et tuiles) et les réutiliser dans la fabrication de nouveaux matériaux.
 - **Impact** : Amélioration de l'efficacité des ressources, réduction des déchets de chantier, et création de produits plus écologiques, renforçant la durabilité de l'industrie de la construction.
 - [CTMNC](https://www.ctmnc.polaris-creations.fr/home/terre-cuite/developpement-durable-economie-circulaire/)
 
-4. **Trois acteurs de la terre cuite unis pour valoriser les terres de chantier**
+#### Trois acteurs de la terre cuite unis pour valoriser les terres de chantier
   - **Contexte** : Plusieurs acteurs de la filière terre cuite se sont associés pour trouver des solutions durables au problème des déchets de terres de chantier.
 - **Application** : En collectant et traitant les terres issues des chantiers, ils les réutilisent pour fabriquer des produits en terre cuite, comme des briques et des tuiles.
 - **Impact** : Valorisation des terres de chantier, réduction des volumes de déchets à gérer, et mise en place de procédés industriels plus respectueux de l'environnement.
 - [Lien](https://www.batiactu.com/edito/trois-acteurs-terre-cuite-unis-valoriser-terres-chantier-63227.php)
 
-5. **Les Rairies Montrieux
+#### Les Rairies Montrieux
 - **Contexte** : Les Rairies, fabricant de produits en terre cuite pour le BTP, intègre une démarche écologique en valorisant les déchets de terre cuite dans la production de nouveaux matériaux.
 - **Application** : Ils recyclent les déchets internes de terre cuite et les réintègrent dans la production de briques, l'assemblage de gabions et autres matériaux de construction.
 - **Impact** : Diminution des déchets industriels, réutilisation des ressources de fabrication, et amélioration de l'image écologique de l'entreprise.
 - [Démarche écologique des Rairies Montrieux](https://www.rairies.com/eco-demarche/)
 
-### Ressources Culturelles
+### Ressources Sectorielle
 
 #### Réemploi des déchets dans la construction en terre crue (Thèse de doctorat)
 
@@ -189,7 +192,7 @@
 - [**Caracterisation**](https://ssp-infoterre.brgm.fr/fr/guide/caracterisation-tex-valorisation-hors-site)
 - [**Valorisation hors site**](https://ssp-infoterre.brgm.fr/fr/guide/valorisation-hors-site-tex)
 
-### Enduit en Terre Crue Fibre Projetée (Enviroboite)
+#### Enduit en Terre Crue Fibre Projetée (Enviroboite)
 
 - **Contexte** : Ce guide présente les techniques d'application des enduits en terre crue, renforcés avec des fibres pour une durabilité accrue dans les projets de construction.
 - **Application** : Utilisation de la terre crue avec des fibres naturelles pour améliorer la résistance des enduits et leur capacité à réguler l'humidité dans les bâtiments.
@@ -197,7 +200,7 @@
 - **Exemple** : Projets de rénovation utilisant des enduits en terre crue fibre projetée pour améliorer l’isolation et la durabilité des bâtiments anciens.
 - **[Enduit en Terre Crue Fibre Projetée](https://www.enviroboite.net/revetement-enduit-en-terre-crue-fibre-projete)**
 
-### Implémentation de la Terre Crue (Terrabloc)
+#### Implémentation de la Terre Crue (Terrabloc)
 
 - **Contexte** : Terrabloc propose des solutions pour l’implémentation de la terre crue dans la construction moderne, avec des briques compressées et d’autres matériaux.
 - **Application** : Utilisation des briques de terre compressée pour des constructions écologiques, adaptées aux contraintes techniques des projets modernes.
@@ -205,7 +208,8 @@
 - **Exemple** : Utilisation de briques Terrabloc pour la construction de bâtiments scolaires ou de bureaux durables.
 - **[Implémentation de la Terre Crue (Terrabloc)](https://www.terrabloc.ch/implementation)**
 
-### Ressource culturelle
+### Ressource Sectorielle
+
 #### Construire en Terre à Paris
 
 - **Contexte** : Ce livre blanc explore les possibilités de construction en terre crue à Paris, en valorisant les terres excavées des chantiers urbains.
@@ -214,7 +218,7 @@
 - **Exemple** : Projets de bâtiments durables à Paris utilisant des matériaux en terre crue.
 - **[Construire en Terre à Paris](https://passerelle-ecologique.paris/wp-content/uploads/2020/05/LIV_Construire-en-terre-a-Paris_small.pdf)**
 
-### Guide Bâtiment Durable : Construction en Terre Crue
+#### Guide Bâtiment Durable : Construction en Terre Crue
 
 - **Contexte** : Ce guide explique les différentes techniques de construction en terre crue et leurs avantages dans un contexte de développement durable.
 - **Application** : Techniques constructives comme les briques de terre crue, le pisé ou les enduits, adaptées à différents projets architecturaux.
@@ -222,7 +226,7 @@
 - **Exemple** : Utilisation de briques de terre crue dans des projets de logements sociaux et de bâtiments publics.
 - **[Construction en Terre Crue (Guide)](https://guidebatimentdurable.brussels/construction-terre-crue#quels-sont-les-diffrents-types-de-terres-et-les-techniques-de-construction-)**
 
-### Terre Crue : De la Caractérisation à l’Application (Nobatek)
+#### Terre Crue : De la Caractérisation à l’Application (Nobatek)
 
 - **Contexte** : Cet article discute de la caractérisation des terres crues, et de leur utilisation dans des projets de construction durable, en valorisant les matériaux locaux.
 - **Application** : Développement de solutions techniques pour intégrer la terre crue dans des constructions modernes, avec des méthodes de caractérisation des matériaux.
@@ -230,7 +234,7 @@
 - **Exemple** : Construction de bâtiments publics en utilisant des terres locales, favorisant une chaîne de production courte.
 - **[Terre Crue : De la Caractérisation à l’Application](https://blog.nobatek.inef4.com/terre-crue-de-la-caracterisation-a-lapplication/)**
 
-### 4 Techniques Constructives en Terre Crue
+#### 4 Techniques Constructives en Terre Crue
 
 - **Contexte** : Cet article explore quatre techniques principales de construction en terre crue, dont le pisé, la bauge, les briques en terre crue, et l’adobe.
 - **Application** : Techniques de construction adaptées à différents types de projets, allant des habitations individuelles aux bâtiments publics.
@@ -238,7 +242,7 @@
 - **Exemple** : Construction de maisons en pisé ou en briques de terre crue dans des régions avec un climat favorable à ces techniques.
 - **[4 Techniques Constructives en Terre Crue](https://www.batirama.com/article/169-terre-crue-4-techniques-a-redecouvrir.html)**
 
-### Construction et Réhabilitation en Terre Crue (AQC)
+#### Construction et Réhabilitation en Terre Crue (AQC)
 
 - **Contexte** : Cette étude examine les défis et les opportunités liés à la construction et à la réhabilitation de bâtiments en terre crue, en tenant compte des aspects techniques et normatifs.
 - **Application** : Réhabilitation de bâtiments anciens en terre crue ou construction neuve en respectant les normes de sécurité et de durabilité.
@@ -246,7 +250,7 @@
 - **Exemple** : Rénovation de maisons traditionnelles en terre crue avec des techniques modernes pour améliorer leur durabilité.
 - **[Construction et Réhabilitation en Terre Crue (AQC)](https://qualiteconstruction.com/wp-content/uploads/2024/05/Etude-Construction-Rehabilitation-Terre-Crue-Vigilance-AQC.pdf)**
 
-### Qu’est-ce qu’une Brique de Terre Crue ? (Geomaterio)
+#### Qu’est-ce qu’une Brique de Terre Crue ? (Geomaterio)
 
 - **Contexte** : Cet article détaille la fabrication, les caractéristiques et les usages des briques de terre crue dans la construction.
 - **Application** : Utilisation des briques de terre crue dans des projets de construction ou de rénovation pour une meilleure isolation thermique et écologique.
@@ -254,7 +258,7 @@
 - **Exemple** : Construction de murs porteurs en briques de terre crue pour des projets de logements écologiques.
 - **[Qu’est-ce qu’une Brique de Terre Crue ?](https://blog.geomaterio.fr/decouvrir/quest-ce-quune-brique-de-terre-crue/)**
 
-### Livret Terre Crue (Odeys)
+#### Livret Terre Crue (Odeys)
 
 - **Contexte** : Ce livret présente une vue d’ensemble sur les techniques et les avantages de l’utilisation de la terre crue dans la construction en France, avec un focus sur la durabilité.
 - **Application** : Différentes méthodes de mise en œuvre de la terre crue dans les projets de construction neuve ou de rénovation.
