@@ -311,7 +311,7 @@
 - **Contexte** : Recybéton est un projet de recherche français visant à promouvoir l'utilisation du béton recyclé dans la construction.
 - **Application** : Les granulats issus de déchets de béton démoli sont utilisés pour produire du béton neuf. Ce béton recyclé est utilisé pour des travaux publics comme des ponts, des routes, et même des bâtiments résidentiels.
 - **Impact** : Le projet Recybéton a permis de prouver la faisabilité technique et économique de l’utilisation du béton recyclé dans les nouvelles constructions. En France, la norme NF EN 206 autorise désormais l'incorporation de granulats recyclés dans la fabrication de béton.
-- **Lien** : [Projet Recybéton](https://www.recybeton.fr/)
+- **Lien** : [Projet Recybéton](https://www.pnrecybeton.fr/)
 
 #### WasteBasedBricks - StoneCycling
 
