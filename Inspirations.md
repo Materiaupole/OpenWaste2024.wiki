@@ -54,7 +54,7 @@
 
 ### Projets Inspirants
 
-### La Brique de Terre Comprimée (BTC)
+#### La Brique de Terre Comprimée (BTC)
 - **Contexte** : La Brique de Terre Comprimée (BTC) est une technologie ancestrale remise au goût du jour pour le réemploi des terres cuites et crues dans le secteur de la construction.
 - **Application** : Les terres cuites concassées sont mélangées à des liants naturels et compressées dans des moules pour créer des briques solides et durables. Ces briques sont utilisées pour la construction de murs porteurs et de cloisons intérieures.
 - **Impact** : Ce projet valorise les matériaux locaux et limite l’empreinte carbone liée à la fabrication des matériaux de construction. Les BTC sont aussi connues pour leurs excellentes performances en isolation thermique et acoustique.
