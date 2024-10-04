@@ -37,3 +37,19 @@ La gestion des débris de terres cuites est soumise à des réglementations, not
 1. **Tri et Sélection** : Mettre en place des systèmes de tri pour récupérer les débris de terre cuite lors de la démolition.
 2. **Innovation en Réutilisation** : Encourager des projets créatifs qui utilisent des débris de terre cuite pour développer de nouveaux produits.
 3. **Collaboration** : Travailler avec des artisans et des designers pour maximiser l'utilisation des débris dans des applications variées.
+
+## Projets Inspirants
+
+### La Brique de Terre Comprimée (BTC)
+- **Contexte** : La Brique de Terre Comprimée (BTC) est une technologie ancestrale remise au goût du jour pour le réemploi des terres cuites et crues dans le secteur de la construction.
+- **Application** : Les terres cuites concassées sont mélangées à des liants naturels et compressées dans des moules pour créer des briques solides et durables. Ces briques sont utilisées pour la construction de murs porteurs et de cloisons intérieures.
+- **Impact** : Ce projet valorise les matériaux locaux et limite l’empreinte carbone liée à la fabrication des matériaux de construction. Les BTC sont aussi connues pour leurs excellentes performances en isolation thermique et acoustique.
+- **Exemple** : La BTC est utilisée dans divers projets architecturaux en Afrique et en Europe, comme dans la construction d’habitations et d’écoles en zones rurales.
+
+### Hubency - Valorisation des Déchets de Terre Cuite
+- **Contexte** : Hubency travaille dans la gestion et la valorisation des déchets inertes issus de la construction, dont ceux liés à la terre cuite (briques et tuiles). La gestion de ces déchets est cruciale pour réduire l'empreinte carbone des chantiers.
+- **Application** : Le projet implique la collecte et le traitement des déchets de terre cuite pour les recycler et les réintroduire dans la chaîne de production. Ces matériaux sont réutilisés pour fabriquer de nouveaux produits de construction.
+- **Impact** : Réduction du volume de déchets inertes, diminution des coûts d'élimination et promotion d'une économie circulaire dans le secteur du BTP.
+- [Hubency](https://www.hubency.com/dechets-valorises/dechets-inertes/brique/)
+
+Plus dans la rubrique [Inspirations](https://github.com/Materiaupole/OpenWaste2024/wiki/Inspirations)
