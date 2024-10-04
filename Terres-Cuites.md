@@ -37,7 +37,3 @@ La gestion des débris de terres cuites est soumise à des réglementations, not
 1. **Tri et Sélection** : Mettre en place des systèmes de tri pour récupérer les débris de terre cuite lors de la démolition.
 2. **Innovation en Réutilisation** : Encourager des projets créatifs qui utilisent des débris de terre cuite pour développer de nouveaux produits.
 3. **Collaboration** : Travailler avec des artisans et des designers pour maximiser l'utilisation des débris dans des applications variées.
-
-## Conclusion
-
-La valorisation des débris de terres cuites représente une opportunité significative pour réduire les déchets du BTP et encourager une économie circulaire. En développant des solutions innovantes et créatives, nous pouvons transformer ces résidus en ressources précieuses, tout en contribuant à un avenir plus durable pour la construction.
