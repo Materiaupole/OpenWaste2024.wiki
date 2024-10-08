@@ -13,10 +13,9 @@ Durant cet événement dédié à l’innovation dans les  matériaux et procéd
 Pendant ces deux jours, vous serez répartis en équipes, chacune dédiée à l'exploration de solutions innovantes pour un matériau spécifique : soit les terres excavées, soit les terres cuites, soit les bétons. Votre mission consistera à développer des pistes de valorisation pour ce matériau, avec l'objectif de le transformer en ressource réutilisable dans une démarche d'économie circulaire. Sous la supervision d'experts, préparez-vous à faire émerger des idées créatives et impactantes !
 
 # Informations Générales
-- Charte du Fablab de l'ICAM
+- [Charte du Fablab de l'ICAM](https://github.com/Materiaupole/OpenWaste2024/blob/main/Chartes%20et%20reglements/Charte-Fablab-Icam.pdf)
 - [Réglement du Hackathon](https://github.com/Materiaupole/OpenWaste2024/blob/main/Chartes%20et%20reglements/R%C3%A8glement%20Open%20Waste%20BTP%20V0.pdf)
 - Plan des locaux
-- les Prix
 
 # Ressources Matériaux
 - [Terres Excavées](https://github.com/Materiaupole/OpenWaste2024/wiki/Terres-Excav%C3%A9es)
@@ -34,13 +33,13 @@ Pendant ces deux jours, vous serez répartis en équipes, chacune dédiée à l'
 # Ressources Vidéos
 
 # Qui Sommes nous ?
-- Matériaupôle
-- ICAM 
-- UPEC
-- ESITC
-- Lycée François Mansart
-- EPA ORSA
-- EPT12 Grand Orly Seine Bièvre
-- Département de l’Essonne
-- CMQ Construction
-- Grand Paris Sud
+- [Matériaupôle](https://www.materiaupole.com/)
+- [ICAM](https://www.icam.fr/)
+- [UPEC](https://www.u-pec.fr/)
+- [ESITC](https://www.esitc-paris.fr/)
+- [Lycée François Mansart](http://www.lyceemansart.fr/)
+- [EPA ORSA](https://www.epa-orsa.fr/)
+- [EPT12 Grand Orly Seine Bièvre](https://www.grandorlyseinebievre.fr/)
+- [Département de l’Essonne](https://www.essonne.fr/)
+- [CMQ Construction](https://www.cmq-constructiondurable.fr/)
+- [Grand Paris Sud](https://www.grandparissud.fr/)
