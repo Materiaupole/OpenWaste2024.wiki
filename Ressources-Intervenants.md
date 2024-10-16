@@ -42,7 +42,7 @@ En Présentiel uniquement
 
 Responsable industriel et scientifiqueResponsable industriel et scientifique - [FIND Climate](https://www.find-climate.com/)
 
-[Jeudi Après-Midi et Vendredi matin](https://meet.jit.si/OpenWasteBTP_JBFraysse)
+[Jeudi toute la journée](https://meet.jit.si/OpenWasteBTP_JBFraysse) et Vendredi matin en présentiel
 
 [contacter par mail](mailto:jean-baptiste@find-climate.com)
 
@@ -79,7 +79,7 @@ Designer Produit et Espace - [Fragment studio](https://studio-fragment.com/)
 
 Responsable terres excavées & économie circulaire chez [Société des grands projets](https://www.societedesgrandsprojets.fr/)
 
-[Vendredi toute la journée](https://meet.jit.si/OpenWasteBTP_TGaudron)
+[Vendredi Après-Midi](https://meet.jit.si/OpenWasteBTP_TGaudron)
 
 [Contacter par mail](mailto:thomas.gaudron@sgp.fr)
 
@@ -89,7 +89,7 @@ Responsable terres excavées & économie circulaire chez [Société des grands p
 
 <img src="https://media.licdn.com/dms/image/v2/C5603AQHP9oTGfD7EhQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1541765609373?e=1734566400&v=beta&t=uipTW-LdjU3WF3uz28CZOrZVm9bLMuvYfxDbnmDyXnc" alt="Photo" width="300">
 
-Responsable management et gestion de projet licences professionnelles et DUT à [IUT Senart Département GCCD](https://www.iutsf.u-pec.fr/)
+Responsable en formation de management et gestion de projet au département GCCD de l'[IUT Senart Département GCCD](https://www.iutsf.u-pec.fr/) En charge des projets drone dans le cadre de projets en génie civil.
 
 En Présentiel Uniquement
 
