@@ -206,9 +206,9 @@ En Présentiel Uniquement
 
 # Nicole Brzustowski
 
-<img src="https://img.freepik.com/vecteurs-premium/profil-silhouette-homme-avatar-masculin-icone-anonyme-visage-censure_434359-85.jpg" alt="Photo" width="300">
+<img src="https://github.com/Materiaupole/OpenWaste2024/blob/main/Pictures/NB.png?raw=true" alt="Photo" width="300">
 
-Rréférente entrepreneurial à l'[UPEC](https://www.u-pec.fr/)
+Responsable du Pôle Entrepreneuriat de l'[UPEC](https://www.u-pec.fr/)
 
 En Présentiel Uniquement
 
