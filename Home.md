@@ -40,5 +40,5 @@ Pendant ces deux jours, vous serez répartis en équipes, chacune dédiée à l'
 - [EPA ORSA](https://www.epa-orsa.fr/)
 - [EPT12 Grand Orly Seine Bièvre](https://www.grandorlyseinebievre.fr/)
 - [Département de l’Essonne](https://www.essonne.fr/)
-- [CMQ Construction](https://www.cmq-constructiondurable.fr/)
+- [CMQ Construction](https://www.campus-metiers-construction-idf.fr/)
 - [Grand Paris Sud](https://www.grandparissud.fr/)
