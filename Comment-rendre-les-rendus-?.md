@@ -16,4 +16,6 @@ Déposer les fichier dans la [Zone de dépot](https://github.com/Materiaupole/Op
 
 Envoyez un mail à [cette adresse](mailto:z.guillaume@materiaupole.com) avec le nom de votre compte Github (créez en un c'est gratuit). On vous ajoutera en contributeur
 
+> [!Caution]
+> Il vous faudra accepter l'invitation !
 
