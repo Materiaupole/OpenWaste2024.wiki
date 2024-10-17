@@ -17,6 +17,7 @@ Pendant ces deux jours, vous serez répartis en équipes, chacune dédiée à l'
 - [Règlement du Hackathon](https://github.com/Materiaupole/OpenWaste2024/blob/main/Chartes%20et%20reglements/R%C3%A8glement%20Open%20Waste%20BTP%20V0.pdf)
 - [Accès aux locaux](https://github.com/Materiaupole/OpenWaste2024/blob/main/Chartes%20et%20reglements/Carte_Acces.pdf)
 - [Annuaire Intervenants](https://github.com/Materiaupole/OpenWaste2024/wiki/Ressources-Intervenants)
+- [Présentation générale](https://github.com/Materiaupole/OpenWaste2024/blob/main/Livrable_et_ressources_autres/2024_OPENWASTE_support%20d%C3%A9roul%C3%A9.pdf)
 
 # Ressources
 
