@@ -6,7 +6,7 @@ Vous trouverez ici l'annuaire des intervenants experts et mentors disponibles po
 
 Chargé de méthodologie chez [Association pour la transition Bas Carbone (ABC)](https://abc-transitionbascarbone.fr/)
 
-[Vendredi toute la journée](https://meet.jit.si/OpenWasteBTP_MDutriez)
+[Vendredi à partir de 11h30](https://meet.jit.si/OpenWasteBTP_MDutriez)
 
 [contacter par mail](mailto:maxence.dutriez1@gmail.com)
 
