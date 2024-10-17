@@ -19,6 +19,12 @@ Pendant ces deux jours, vous serez répartis en équipes, chacune dédiée à l'
 - [Annuaire Intervenants](https://github.com/Materiaupole/OpenWaste2024/wiki/Ressources-Intervenants)
 
 # Ressources
+
+## Orga générale
+- [Checklist chef d'équipe](https://github.com/Materiaupole/OpenWaste2024/blob/main/Chartes%20et%20reglements/Check-list%20du%20manager%20d'%C3%A9quipe%20de%20hackathon.pdf)
+- [livrable intermédiaire](https://github.com/Materiaupole/OpenWaste2024/blob/main/Livrable et ressources autres/hackathon livrable intermediaire v2.docx)
+- [livrable définitif](https://github.com/Materiaupole/OpenWaste2024/blob/main/Livrable et ressources autres/hackathon livrable definitif.docx)
+
 ## Matériaux
 - [Terres Excavées](https://github.com/Materiaupole/OpenWaste2024/wiki/Terres-Excav%C3%A9es)
 - [Terres Cuites](https://github.com/Materiaupole/OpenWaste2024/wiki/Terres-Cuites)
