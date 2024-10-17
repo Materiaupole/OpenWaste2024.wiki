@@ -148,6 +148,7 @@ En Présentiel Uniquement
 # Léa Chambaudet
 
 <img src="https://media.licdn.com/dms/image/v2/D4E03AQFQ_1w5OEAJVQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1666770503611?e=1734566400&v=beta&t=Z_HS9O1tSOtGzsA9MRB15ys86Mca70zzKwNdlf4-jjw" alt="Photo" width="300">
+
 Chargée d'études développement durable et responsabilité sociétale chez [UPEC](https://www.u-pec.fr/)
 
 En Présentiel Uniquement
