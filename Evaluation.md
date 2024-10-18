@@ -30,10 +30,10 @@ En deux parties, la première : tous les mentors et experts présents notent 5 g
 
 C'est cette évaluation qui donnera les notes pour les étudiants évalués sur leur projet.
 > [!Note]
-> Les intervenants sont libre dans les ressources à mobiliser par équipe pour évaluer les projets mais sont encouragé à s'axer sur le ["livrable définitif"](https://github.com/Materiaupole/OpenWaste2024/blob/main/Livrable_et_ressources_autres/hackathon_livrable_definitif.docx)
+> Les intervenants sont libre dans les ressources à mobiliser par équipe pour évaluer les projets mais sont encouragé à s'axer sur le ["livrable définitif"](https://github.com/Materiaupole/OpenWaste2024/blob/main/Livrable_et_ressources_autres/hackathon_livrable_definitif.docx) à rendre dans la zone de dépot section [Rendu_final](https://github.com/Materiaupole/OpenWaste2024/blob/main/Zone_Depot/Rendu_final/README.md)
 
 ## Seconde Partie
-Debrief des intervenants volontaire sur les résultats du formulaire et sélection des 7 Lauréats qui passeront devant le grand Jury. Elle sera basé principalement sur les notes mais les livrables définitifs serviront à départager les débats.
+Debriefing des intervenants volontaire sur les résultats du formulaire et sélection des 7 Lauréats qui passeront devant le grand Jury. Elle sera basé principalement sur les notes mais les livrables définitifs serviront à départager les débats.
 
 
 # Grand Jury
