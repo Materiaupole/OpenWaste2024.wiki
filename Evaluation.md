@@ -39,8 +39,9 @@ Debrief des intervenants volontaire sur les résultats du formulaire et sélecti
 # Grand Jury
 
 Les lauréats passent devant le grand jury pendant trois (3) minutes de présentation libre (pitch) et ont sept (7) minutes de questions.
+Une présentation pdf est encouragée et sera a déposé dans la [Zone de dépot](https://github.com/Materiaupole/OpenWaste2024/tree/main/Zone_Depot) dans le dossier [Présentation](https://github.com/Materiaupole/OpenWaste2024/tree/main/Zone_Depot/Pr%C3%A9sentation)
 Suite à ces présentation le grand jury délibèrent en privé avec un orchestrateur pour orienter le débat et sélectionnent trois vainqueurs : 
 - premier prix
 - second prix
 - troisième prix
-- coup de coeur
+- coup de cœur
