@@ -45,3 +45,11 @@ Suite à ces présentation le grand jury délibèrent en privé avec un orchestr
 - second prix
 - troisième prix
 - coup de cœur
+
+## Composition du Jury 
+
+Hasana SADIKI - Adjointe au Maire en charge de la Culture, du Sport, de la Vie Associative
+Lolita RUBENS - Vice Présidente Responsabilité sociétale de l'Université
+Abd BAGHAD - Enseignant chercheur en matériaux
+Georges COSTANTINE - coordinateur du projet habitat low tech
+Zacharie GUILLAUME - Chargé de mission au Matériaupôle
