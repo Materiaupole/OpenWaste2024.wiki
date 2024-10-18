@@ -161,7 +161,7 @@ En Présentiel Uniquement
 
 <img src="https://media.licdn.com/dms/image/v2/C5603AQFE0Zu4QORw4Q/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1642662343562?e=1734566400&v=beta&t=dYLfeQM-xC9wGESJBmKhw-UeocqEwDedTeNYwmie1fo" alt="Photo" width="300">
 
-Directeur opérationnel [CMQ - Campus Transition Numérique et Ecologique dans la Construction](https://www.cmq-constructiondurable.fr/)
+Directeur opérationnel [CMQ - Campus Transition Numérique et Ecologique dans la Construction](https://www.campus-metiers-construction-idf.fr/)
 
 En Présentiel Uniquement
 
