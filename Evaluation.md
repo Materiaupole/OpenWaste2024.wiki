@@ -21,6 +21,7 @@ En deux parties, la première : tous les mentors et experts présents notent 5 g
 - L'exploitation des ressources
 ### Le produit
 - Description de la solution
+- Viabilité économique
 - Identification des acteurs
 - Analyse du marché
 - Est-ce une solution SMART ?
